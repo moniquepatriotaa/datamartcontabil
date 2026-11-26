@@ -1,4 +1,8 @@
+# Data Mart Contábil | ERCON Contabilidade
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Banco%20de%20Dados-336791)
+![Pentaho](https://img.shields.io/badge/Pentaho-ETL-6A287E)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-F58220)
 
 ## Sobre o projeto
 
